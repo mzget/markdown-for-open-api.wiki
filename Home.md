@@ -1,7 +1,9 @@
 # monorepo-open-api
 
+<p>
 This repository is monorepo concept for leverage the consistency power of git flow and automation pipeline.
 It contains many related projects of KBANK-OPEN-API-Sandbox, but only one linter, test configuration, and CICD pipeline.
+</p>
 
 ## The related modules
 
