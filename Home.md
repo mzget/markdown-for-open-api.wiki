@@ -12,4 +12,4 @@ It contains many related projects of KBANK-OPEN-API-Sandbox, but only one linter
 
 ## Architecture Overview
 
-![OPEN-API-Portal](https://octodex.github.com/asset/KBANK-OPEN-API-Diagram.jpg)
+![OPEN-API-Portal](https://raw.githubusercontent.com/wiki/mzget/markdown-for-open-api/assets/KBANK-OPEN-API-Diagram.jpg)
