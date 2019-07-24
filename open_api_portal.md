@@ -5,7 +5,17 @@
 **Pages**
 - Home
 - API-Catalogs
-- FAQ
-- Get-Start
 - Login, Register, Forgot-Password
 - App-Dashboard
+- FAQ (Markdown)
+- Get-Started (Markdown)
+- API guide (Markdown)
+- API document (Markdown)
+- Markdown Editor
+
+**Components**
+- Markdown Renderer
+- API console
+- QR-Payment test.
+- Custom Simulator.
+
