@@ -1,5 +1,7 @@
 ### open_api_portal
-Module name [@open-api/react](https://apiportal.kasikornbank.com)
+
+**Module name** [@open-api/react](https://apiportal.kasikornbank.com)
+
 **Pages**
 - Home
 - API-Catalogs
