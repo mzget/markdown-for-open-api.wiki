@@ -10,7 +10,7 @@ It contains many related projects of KBANK-OPEN-API-Sandbox, but only one linter
 ## The related modules
 
 -   @open-api/api-gateway
--   @open-api/react
+-   [@open-api/react](https://github.com/mzget/markdown-for-open-api/wiki/open_api_portal)
 -   @open-api/e2e-react
 -   @open-api/components
 - @open-api/ui_storybook
